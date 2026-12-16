@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="360" viewBox="0 0 920 360">
+<rect width="920" height="360" fill="#8f3b26"/>
+<text x="24" y="36" font-family="monospace" font-size="20" fill="#fff7ec">ARA 749 — pista de shards (demo, 4 workers)</text>
+<text x="24" y="60" font-family="monospace" font-size="13" fill="#f3cdbb">makespan 633s · sequencial 2497s · speedup 3.94x · LPT por duração histórica</text>
+<rect x="748" y="16" width="148" height="44" rx="6" fill="#1c1c22"/>
+<text x="822" y="46" text-anchor="middle" font-family="monospace" font-size="24" fill="#ffb000">10:33</text>
+<rect x="0" y="96" width="920" height="52" fill="#8f3b26"/>
+<line x1="0" y1="96" x2="920" y2="96" stroke="#fff7ec" stroke-width="3"/>
+<text x="52" y="130" text-anchor="middle" font-family="monospace" font-size="26" fill="#fff7ec">1</text>
+<rect x="110" y="105" width="520" height="34" rx="17" fill="#f2c14e"/>
+<text x="120" y="126" font-family="monospace" font-size="12" fill="#26221c">e2e-checkout 430s</text>
+<rect x="633" y="105" width="188" height="34" rx="17" fill="#4ea8f2"/>
+<text x="643" y="126" font-family="monospace" font-size="12" fill="#26221c">migracoes-banco 157s</text>
+<rect x="824" y="105" width="47" height="34" rx="17" fill="#7dd87d"/>
+<text x="882" y="126" font-family="monospace" font-size="13" fill="#fff7ec">628s</text>
+<rect x="0" y="148" width="920" height="52" fill="#96422c"/>
+<line x1="0" y1="148" x2="920" y2="148" stroke="#fff7ec" stroke-width="3"/>
+<text x="52" y="182" text-anchor="middle" font-family="monospace" font-size="26" fill="#fff7ec">2</text>
+<rect x="110" y="157" width="429" height="34" rx="17" fill="#f27d9d"/>
+<text x="120" y="178" font-family="monospace" font-size="12" fill="#26221c">integracao-pagamentos 355s</text>
+<rect x="542" y="157" width="226" height="34" rx="17" fill="#c39df2"/>
+<text x="552" y="178" font-family="monospace" font-size="12" fill="#26221c">e2e-login 188s</text>
+<rect x="771" y="157" width="99" height="34" rx="17" fill="#f2994e"/>
+<text x="781" y="178" font-family="monospace" font-size="12" fill="#26221c">acessibilidade 84s</text>
+<text x="881" y="178" font-family="monospace" font-size="13" fill="#fff7ec">627s</text>
+<rect x="0" y="200" width="920" height="52" fill="#8f3b26"/>
+<line x1="0" y1="200" x2="920" y2="200" stroke="#fff7ec" stroke-width="3"/>
+<text x="52" y="234" text-anchor="middle" font-family="monospace" font-size="26" fill="#fff7ec">3</text>
+<rect x="110" y="209" width="363" height="34" rx="17" fill="#4ef2d8"/>
+<text x="120" y="230" font-family="monospace" font-size="12" fill="#26221c">api-relatorios 301s</text>
+<rect x="476" y="209" width="255" height="34" rx="17" fill="#f2e14e"/>
+<text x="486" y="230" font-family="monospace" font-size="12" fill="#26221c">api-contratos 212s</text>
+<rect x="734" y="209" width="114" height="34" rx="17" fill="#9db8f2"/>
+<text x="744" y="230" font-family="monospace" font-size="12" fill="#26221c">unidade-regras 96s</text>
+<text x="859" y="230" font-family="monospace" font-size="13" fill="#fff7ec">609s</text>
+<rect x="0" y="252" width="920" height="52" fill="#96422c"/>
+<line x1="0" y1="252" x2="920" y2="252" stroke="#fff7ec" stroke-width="3"/>
+<text x="52" y="286" text-anchor="middle" font-family="monospace" font-size="26" fill="#fff7ec">4</text>
+<rect x="110" y="261" width="318" height="34" rx="17" fill="#a8f24e"/>
+<text x="120" y="282" font-family="monospace" font-size="12" fill="#26221c">integracao-estoque 264s</text>
+<rect x="431" y="261" width="289" height="34" rx="17" fill="#f24e4e"/>
+<text x="441" y="282" font-family="monospace" font-size="12" fill="#26221c">carga-fumaca 240s</text>
+<rect x="723" y="261" width="154" height="34" rx="17" fill="#4e7df2"/>
+<text x="733" y="282" font-family="monospace" font-size="12" fill="#26221c">snapshot-ui 129s</text>
+<text x="888" y="282" font-family="monospace" font-size="13" fill="#fff7ec">633s</text>
+<line x1="0" y1="304" x2="920" y2="304" stroke="#fff7ec" stroke-width="3"/>
+<rect x="876" y="96" width="8" height="13" fill="#fff7ec"/>
+<rect x="884" y="96" width="8" height="13" fill="#1c1c22"/>
+<rect x="876" y="109" width="8" height="13" fill="#1c1c22"/>
+<rect x="884" y="109" width="8" height="13" fill="#fff7ec"/>
+<rect x="876" y="122" width="8" height="13" fill="#fff7ec"/>
+<rect x="884" y="122" width="8" height="13" fill="#1c1c22"/>
+<rect x="876" y="135" width="8" height="13" fill="#1c1c22"/>
+<rect x="884" y="135" width="8" height="13" fill="#fff7ec"/>
+<rect x="876" y="148" width="8" height="13" fill="#fff7ec"/>
+<rect x="884" y="148" width="8" height="13" fill="#1c1c22"/>
+<rect x="876" y="161" width="8" height="13" fill="#1c1c22"/>
+<rect x="884" y="161" width="8" height="13" fill="#fff7ec"/>
+<rect x="876" y="174" width="8" height="13" fill="#fff7ec"/>
+<rect x="884" y="174" width="8" height="13" fill="#1c1c22"/>
+<rect x="876" y="187" width="8" height="13" fill="#1c1c22"/>
+<rect x="884" y="187" width="8" height="13" fill="#fff7ec"/>
+<rect x="876" y="200" width="8" height="13" fill="#fff7ec"/>
+<rect x="884" y="200" width="8" height="13" fill="#1c1c22"/>
+<rect x="876" y="213" width="8" height="13" fill="#1c1c22"/>
+<rect x="884" y="213" width="8" height="13" fill="#fff7ec"/>
+<rect x="876" y="226" width="8" height="13" fill="#fff7ec"/>
+<rect x="884" y="226" width="8" height="13" fill="#1c1c22"/>
+<rect x="876" y="239" width="8" height="13" fill="#1c1c22"/>
+<rect x="884" y="239" width="8" height="13" fill="#fff7ec"/>
+<rect x="876" y="252" width="8" height="13" fill="#fff7ec"/>
+<rect x="884" y="252" width="8" height="13" fill="#1c1c22"/>
+<rect x="876" y="265" width="8" height="13" fill="#1c1c22"/>
+<rect x="884" y="265" width="8" height="13" fill="#fff7ec"/>
+<rect x="876" y="278" width="8" height="13" fill="#fff7ec"/>
+<rect x="884" y="278" width="8" height="13" fill="#1c1c22"/>
+<rect x="876" y="291" width="8" height="13" fill="#1c1c22"/>
+<rect x="884" y="291" width="8" height="13" fill="#fff7ec"/>
+<text x="110" y="336" font-family="monospace" font-size="13" fill="#f3cdbb">largada 0s</text>
+<text x="880" y="336" text-anchor="end" font-family="monospace" font-size="13" fill="#fff7ec">chegada 633s</text>
+</svg>
